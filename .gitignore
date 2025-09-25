@@ -1,0 +1,24 @@
+# Binaries
+/book-club-api
+*.exe
+*.out
+
+# IDE
+.vscode/
+.idea/
+
+# Go
+bin/
+
+# OS files
+.DS_Store
+
+# Ignore all logfiles and tempfiles.
+/log/*
+/tmp/*
+
+# Ignore Docker volume mount artifacts (if any)
+*.pid
+
+# Ignore dotenv files with secrets
+.env*
